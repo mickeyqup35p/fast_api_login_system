@@ -4,9 +4,9 @@ from datetime import datetime, timedelta, timezone
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
 
-from app.db import D1Database, Settings, get_db, get_settings
-from app.schemas import AuthResponse, CredentialsRequest, MessageResponse, UserResponse
-from app.security import (
+from db import D1Database, Settings, get_db, get_settings
+from schemas import AuthResponse, CredentialsRequest, MessageResponse, UserResponse
+from security import (
     generate_session_token,
     hash_password,
     hash_token,

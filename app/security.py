@@ -4,7 +4,7 @@ import hashlib
 import hmac
 import secrets
 
-PBKDF2_ITERATIONS = 100_000
+PBKDF2_ITERATIONS = 10_000
 PBKDF2_ALGORITHM = "sha256"
 HASH_PREFIX = "pbkdf2_sha256"
 

@@ -289,7 +289,7 @@ HTML_PAGE = """<!DOCTYPE html>
         if (!res.ok) {
           const msg = Array.isArray(data.detail)
             ? data.detail.map((d) => d.msg).join("；")
-            : (data.detail || "操作失敗，請檢查輸入內容。");
+            : (data.detail || `操作失敗 (HTTP ${res.status})，請稍後再試。`);
           showAlert(msg, "error");
           return;
         }

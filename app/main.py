@@ -2,8 +2,8 @@
 
 from fastapi import FastAPI
 
-from app.auth import router as auth_router
-from app.ui import router as ui_router
+from auth import router as auth_router
+from ui import router as ui_router
 
 app = FastAPI(
     title="FastAPI D1 Auth",

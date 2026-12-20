@@ -1,0 +1,21 @@
+[project]
+name = "fastapi-d1-auth"
+version = "0.1.0"
+description = "FastAPI authentication system on Cloudflare Python Workers with D1 SQLite"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+    "pytest",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

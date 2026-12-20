@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fastapi-d1-auth",
+  "main": "app/main.py",
+  "compatibility_date": "2026-12-16",
+  "compatibility_flags": [
+    "python_workers"
+  ],
+  "vars": {
+    "SESSION_TTL_SECONDS": "604800",
+    "COOKIE_SECURE": "true"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fastapi-auth-db",
+      "database_id": "c048a2ad-00ee-4dbe-87fa-197bbfcaea0c",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

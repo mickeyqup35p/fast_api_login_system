@@ -34,9 +34,12 @@ class D1Database:
         if params:
             stmt = stmt.bind(*params)
         row = await stmt.first()
-        if row is None:
+        if not row:
             return None
-        return dict(_to_py(row))
+        py_row = _to_py(row)
+        if not py_row:
+            return None
+        return dict(py_row)
 
     async def execute(self, sql: str, *params: Any) -> Any:
         """Execute a write statement (INSERT/UPDATE/DELETE) and return metadata."""

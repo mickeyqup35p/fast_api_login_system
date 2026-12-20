@@ -7,8 +7,8 @@ from typing import Any
 import pytest
 from fastapi.testclient import TestClient
 
-from app.db import D1Database, Settings, get_db, get_settings
-from app.main import app
+from db import D1Database, Settings, get_db, get_settings
+from main import app
 
 MIGRATION_FILE = Path(__file__).resolve().parent.parent / "migrations" / "0001_init.sql"
 
